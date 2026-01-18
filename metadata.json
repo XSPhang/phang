@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Homework Helper AI",
+  "description": "An AI-powered parent dashboard and homework scanner that helps track assignments and provides intelligent feedback using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
